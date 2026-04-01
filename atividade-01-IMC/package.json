@@ -1,0 +1,16 @@
+{
+  "name": "atividade-01-imc",
+  "version": "1.0.0",
+  "description": "Aplicação IMC com API backend em Express",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.18.4"
+  }
+}
